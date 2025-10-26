@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kartikeya Computer Care — Rawatsar</title>
+  <meta name="description" content="Kartikeya Computer Care | Laptop & Computer Repair, Second-hand Sales — Rawatsar">
+  <style>
+    :root{
+      --accent:#1565c0;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f6f8fb;
+      --maxw:1100px;
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:62px;height:62px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#0ea5a6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{font-size:22px;margin:0}
+    p.lead{color:var(--muted);margin:4px 0 0}
+
+    .hero{background:linear-gradient(180deg,rgba(21,101,192,0.06),transparent);border-radius:var(--radius);padding:22px;margin-top:20px;display:flex;gap:20px;align-items:center}
+    .hero-left{flex:1}
+    .hero-right{width:260px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(12,15,20,0.06)}
+    .card h3{margin:0 0 8px}
+    ul{margin:0;padding-left:18px}
+
+    .inventory{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .item{display:flex;gap:12px;align-items:center}
+    .thumb{width:76px;height:56px;background:#eef2ff;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);padding:18px}
+
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.hero-right{width:100%}.inventory{grid-template-columns:1fr}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}.header-right{display:none}.container{padding:18px}.logo{width:52px;height:52px}}
+
+    .contact-row{display:flex;gap:10px;align-items:center;margin-top:10px}
+    .btn-ghost{border:1px solid #e6eef8;padding:10px 12px;border-radius:10px;text-decoration:none;color:var(--accent);display:inline-flex;gap:8px;align-items:center}
+    .muted{color:var(--muted)}
+    .hours{font-size:14px}
+    .map{width:100%;height:220px;border-radius:10px;overflow:hidden;border:1px solid #e6eef8;margin-top:12px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8;background:white;margin-top:8px}
+    form button{margin-top:10px;padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:white;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">KC</div>
+        <div>
+          <h1>Kartikeya Computer Care</h1>
+          <p class="lead">Rawatsar — Laptop & Computer Services • Second-hand Systems</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <div style="text-align:right">
+          <div class="muted">Owner</div>
+          <div style="font-weight:700">Manpal Soni</div>
+          <div class="contact-row">
+            <a class="btn-ghost" href="tel:9950260158">📞 99502 60158</a>
+            <a class="btn-ghost" href="https://wa.me/919950260158" target="_blank">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h2 style="margin-top:0">Fast, Honest & Affordable Computer Care in Rawatsar</h2>
+        <p class="muted">We repair laptops & desktops, tune up software, replace parts, and sell reliable second-hand computers — backed by friendly local service.</p>
+
+        <div style="margin-top:14px">
+          <a class="cta" href="tel:9950260158">Call / WhatsApp: 99502 60158</a>
+          <a class="btn-ghost" style="margin-left:10px" href="#services">Our Services</a>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3>Repairs & Service</h3>
+            <p class="muted">Screen, battery, keyboard, motherboard, data recovery, OS install & more.</p>
+          </div>
+          <div class="card">
+            <h3>Second-hand Sales</h3>
+            <p class="muted">Tested, cleaned and warrantied used laptops & desktops — buy/sell/exchange.</p>
+          </div>
+          <div class="card">
+            <h3>Parts & Accessories</h3>
+            <p class="muted">Chargers, SSDs, RAM, cooling pads, and genuine spare parts where possible.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-right card">
+        <div style="font-size:15px;font-weight:700">Quick Info</div>
+        <div class="muted" style="margin-top:6px">Location</div>
+        <div>Rawatsar, Rajasthan</div>
+
+        <div class="muted" style="margin-top:10px">Working Hours</div>
+        <div class="hours">Mon–Sat: 9:00 AM – 7:00 PM<br>Sun: Closed</div>
+
+        <div class="muted" style="margin-top:10px">Contact</div>
+        <div style="margin-top:8px">
+          <a class="btn-ghost" href="tel:9950260158">📞 99502 60158</a>
+          <a class="btn-ghost" href="https://wa.me/919950260158" target="_blank">💬 WhatsApp</a>
+        </div>
+
+        <div class="muted" style="margin-top:12px">Find us</div>
+        <div class="map">
+          <!-- Placeholder map: replace src with actual Google Maps embed if you have an address -->
+          <iframe width="100%" height="100%" frameborder="0" style="border:0" src="https://www.google.com/maps?q=Rawatsar+Rajasthan&output=embed" allowfullscreen></iframe>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services" style="margin-top:20px">
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <h2 style="margin:0">Services & Offerings</h2>
+        <div class="muted">Quality checks on all second-hand devices</div>
+      </div>
+
+      <div class="grid" style="margin-top:12px">
+        <div class="card">
+          <h3>Diagnostic & Repair</h3>
+          <ul>
+            <li>Free basic diagnostic</li>
+            <li>Motherboard & component repairs</li>
+            <li>Screen and keyboard replacement</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Upgrades & Builds</h3>
+          <ul>
+            <li>SSD upgrades, RAM upgrades</li>
+            <li>Custom desktop builds</li>
+            <li>Performance tuning & cleanup</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Second-hand Market</h3>
+          <div class="inventory" style="margin-top:8px">
+            <div class="item">
+              <div class="thumb">i5</div>
+              <div>
+                <div style="font-weight:700">Dell Latitude — Refurbished</div>
+                <div class="muted">Good battery, 8GB RAM, 256GB SSD</div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="thumb">i3</div>
+              <div>
+                <div style="font-weight:700">HP / Lenovo — Budget</div>
+                <div class="muted">Affordable, tested, warranty available</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:20px;display:grid;grid-template-columns:2fr 1fr;gap:16px">
+      <div class="card">
+        <h2 style="margin-top:0">About Kartikeya Computer Care</h2>
+        <p class="muted">Owned and operated by <strong>Mr. Manpal Soni</strong>, Kartikeya Computer Care is a local, family-friendly shop in Rawatsar providing affordable repairs and tested second-hand devices. We focus on transparent pricing, clear communication, and reliable after-service support.</p>
+
+        <h3 style="margin-top:12px">Why choose us?</h3>
+        <ul>
+          <li>Honest pricing and clear diagnostics</li>
+          <li>Parts replacement with tested components</li>
+          <li>Short turnaround times for common repairs</li>
+        </ul>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Contact & Quick Enquiry</h3>
+        <div class="muted">Call or message on WhatsApp for fastest response.</div>
+        <div style="margin-top:8px;font-weight:700">📞 99502 60158</div>
+
+        <form action="mailto:example@example.com" method="post" enctype="text/plain">
+          <label>Name</label>
+          <input type="text" name="name" placeholder="Your name" required>
+          <label>Phone / WhatsApp</label>
+          <input type="text" name="phone" placeholder="e.g. 99502 60158" required>
+          <label>Message</label>
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+          <button type="submit">Send Enquiry</button>
+        </form>
+      </aside>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Kartikeya Computer Care — Rawatsar</div>
+      <div class="muted">Owner: Mr. Manpal Soni • Phone: <a href="tel:9950260158">99502 60158</a></div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
